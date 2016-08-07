@@ -25,6 +25,9 @@
   - [x] - Client
 
 ### [CPU Control](/techcompliant/TC-Specs/blob/master/CPU/cpu-control.md)
+| Status  | Priority | ETA     |
+|:-------:|:--------:|:-------:|
+|         |          |         |
   - [x] - Spec
   - [ ] - Emulator
   - [x] - GameServer
