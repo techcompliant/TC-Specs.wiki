@@ -44,14 +44,14 @@
 |         |          |         |
   - [x] - Spec
   - [ ] - Emulator
-  - [x] - GameServer
-  - [x] - Client
+  - [] - GameServer
+  - [] - Client
 
 ### [IMVA](/techcompliant/TC-Specs/blob/master/Displays/IMVA.md)
   - [x] - Spec
   - [x] - Emulator
-  - [x] - GameServer
-  - [x] - Client
+  - [] - GameServer
+  - [] - Client
 
 ### [LEM1802](/techcompliant/TC-Specs/blob/master/Displays/LEM1802.txt)
   - [x] - Spec
@@ -76,8 +76,8 @@
 |         |          |         |
   - [x] - Spec
   - [ ] - Emulator
-  - [ ] - GameServer
-  - [ ] - Client
+  - [x] - GameServer
+  - [x] - Client
 
 ### [RACM](/techcompliant/TC-Specs/blob/master/IO%20Data/KaiComm-RACM.md)
 | Status  | Priority | ETA     |
