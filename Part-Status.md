@@ -38,8 +38,11 @@
 
 ## [Displays](/techcompliant/TC-Specs/tree/master/Displays)
 ### [EDC](/techcompliant/TC-Specs/blob/master/Displays/EDC.md)
+| Status  | Priority | ETA     |
+|:-------:|:--------:|:-------:|
+|         |          |         |
   - [x] - Spec
-  - [x] - Emulator
+  - [ ] - Emulator
   - [x] - GameServer
   - [x] - Client
 
@@ -192,6 +195,9 @@
 
 # Template
 ### [Name](url to spec file)
+| Status  | Priority | ETA     |
+|:-------:|:--------:|:-------:|
+|         |          |         |
   - [ ] - Spec
   - [ ] - Emulator
   - [ ] - GameServer
