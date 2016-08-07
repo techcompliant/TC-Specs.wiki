@@ -57,8 +57,11 @@
 
 ## [HIC Misc](/techcompliant/TC-Specs/tree/master/HIC-Misc)
 ### [Elevator](/techcompliant/TC-Specs/blob/master/HIC-Misc/elevator.md)
+| Status  | Priority | ETA     |
+|:-------:|:--------:|:-------:|
+|         |          |         |
   - [x] - Spec
-  - [x] - Emulator
+  - [ ] - Emulator
   - [x] - GameServer
   - [x] - Client
 
