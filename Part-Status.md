@@ -26,7 +26,7 @@
 
 ### [CPU Control](/techcompliant/TC-Specs/blob/master/CPU/cpu-control.md)
   - [x] - Spec
-  - [x] - Emulator
+  - [ ] - Emulator
   - [x] - GameServer
   - [x] - Client
 
