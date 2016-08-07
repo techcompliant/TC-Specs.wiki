@@ -44,14 +44,14 @@
 |         |          |         |
   - [x] - Spec
   - [ ] - Emulator
-  - [] - GameServer
-  - [] - Client
+  - [ ] - GameServer
+  - [ ] - Client
 
 ### [IMVA](/techcompliant/TC-Specs/blob/master/Displays/IMVA.md)
   - [x] - Spec
   - [x] - Emulator
-  - [] - GameServer
-  - [] - Client
+  - [ ] - GameServer
+  - [ ] - Client
 
 ### [LEM1802](/techcompliant/TC-Specs/blob/master/Displays/LEM1802.txt)
   - [x] - Spec
