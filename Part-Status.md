@@ -51,6 +51,9 @@
   - [ ] - Client
 
 ### [IMVA](/techcompliant/TC-Specs/blob/master/Displays/IMVA.md)
+| Status  | Priority | ETA     |
+|:-------:|:--------:|:-------:|
+|         |          |         |
   - [x] - Spec
   - [x] - Emulator
   - [ ] - GameServer
