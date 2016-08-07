@@ -6,6 +6,7 @@
  - [IO Data](#io-data)
  - [Input](#input)
  - [Navigation](#navigation)
+ - [Sensors](#sensors)
  - [Simple Output](#simple-output)
  - [Storage](#storage)
 
@@ -106,15 +107,6 @@
   - [ ] - Client
 
 ## [Input](/techcompliant/TC-Specs/tree/master/Input)
-### [GCA3623](/techcompliant/TC-Specs/blob/master/Input/LifeSYS-GCA3623.md)
-| Status  | Priority | ETA     |
-|:-------:|:--------:|:-------:|
-| Started | Mid      | NOW     |
-  - [x] - Spec
-  - [x] - Emulator
-  - [ ] - GameServer
-  - [ ] - Client
-
 ### [Keyboard](/techcompliant/TC-Specs/blob/master/Input/keyboard.md)
   - [x] - Spec
   - [x] - Emulator
@@ -155,6 +147,16 @@
 |         |          |         |
   - [x] - Spec
   - [ ] - Emulator
+  - [ ] - GameServer
+  - [ ] - Client
+
+## [Sensors](/techcompliant/TC-Specs/tree/master/Sensors/)
+### [GCA3623](/techcompliant/TC-Specs/blob/master/Sensors/LifeSYS-GCA3623.md)
+| Status  | Priority | ETA     |
+|:-------:|:--------:|:-------:|
+| Started | Mid      | NOW     |
+  - [x] - Spec
+  - [x] - Emulator
   - [ ] - GameServer
   - [ ] - Client
 
