@@ -56,8 +56,8 @@
 |         |          |         |
   - [x] - Spec
   - [x] - Emulator
-  - [ ] - GameServer
-  - [ ] - Client
+  - [X] - GameServer
+  - [X] - Client
 
 ### [LEM1802](/techcompliant/TC-Specs/blob/master/Displays/LEM1802.txt)
   - [x] - Spec
@@ -81,7 +81,7 @@
 |:-------:|:--------:|:-------:|
 |         |          |         |
   - [x] - Spec
-  - [ ] - Emulator
+  - [X] - Emulator
   - [x] - GameServer
   - [x] - Client
 
@@ -99,8 +99,8 @@
 |:-------:|:--------:|:-------:|
 |         |          |         |
   - [x] - Spec
-  - [ ] - Emulator
-  - [ ] - GameServer
+  - [X] - Emulator
+  - [X] - GameServer
   - [ ] - Client
 
 ### [SSI](/techcompliant/TC-Specs/blob/master/IO%20Data/KaiComm-SSI.md)
