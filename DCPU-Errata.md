@@ -21,7 +21,8 @@ This principle can guide us through all the tricky combinations, mostly involvin
 set push, pop    ; No effect.
 
 set push, 6
-set push, peek ; Duplicates the top argument, so there are two 6s on the stack now.
+set push, peek ; Duplicates the top argument,
+               ; so there are two 6s on the stack now.
 
 jsr pop   ; Pops the target address first, then pushes the PC.
 
@@ -48,7 +49,8 @@ Similarly, referencing `SP` follows the order above:
 ; Suppose SP is 0xffee right now.
 set push, sp   ; Now SP is 0xffed, and [0xffed] contains 0xffee.
 
-set sp, pop    ; This sets SP to [SP]. SP gets incremented first, but then gets overwritten.
+set sp, pop    ; This sets SP to [SP]. SP gets incremented first,
+               ; but then gets overwritten.
 
 ; Suppose SP is 0xffee and [0xffee] is 7.
 add sp, pop    ; This pops the 7 and increments SP to 0xffef.
@@ -79,14 +81,16 @@ Finally, there are permutations involving `EX`. These are mostly straightforward
 
 ```
 set ex, 5
-add ex, 3 ; Adds 5 to 3 to produce 8, and sets EX to 8 - then EX is set to 0 because no overflow.
+add ex, 3 ; Adds 5 to 3 to produce 8, and sets EX to 8 -
+          ; but then EX is set to 0 because no overflow.
 
 set ex, 0x8400
 add ex, ex ; That adds to 0x800, which is overflow, so EX is set to 1.
 
 set ex, 324
 set a, 19
-adx a, ex    ; ADX is b = b + a + EX, so A is set to 19 + 324 + 324 = 667. EX is set to 0.
+adx a, ex    ; ADX is b = b + a + EX, so A is set to:
+             ; 19 + 324 + 324 = 667. EX is set to 0.
 ```
 
 ## Signed Division
